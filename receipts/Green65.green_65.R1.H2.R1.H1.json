@@ -1,0 +1,31 @@
+{
+  "file": "proofs/Green65.green_65.R1.H2.R1.H1.lean",
+  "proof_sha256": "d79fcc4448f170f675778a4fcb2657b423c6d59ab0fb583782f1e4999bf1db6f",
+  "checker_sha256": "59190c1af6dd215a2acda93bec1732693dc0507057e278567b3bcf773eded453",
+  "fc_pin": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "memory_limit_bytes": 6442450944,
+  "swap_enabled": false,
+  "cpus": "4,5",
+  "accepted": true,
+  "measurement": {
+    "checker_exit": 0,
+    "elapsed_seconds": 302.09690401601256,
+    "peak_cgroup_bytes": 1960284160
+  },
+  "verdict": {
+    "file": "proofs/Green65.green_65.R1.H2.R1.H1.lean",
+    "type": "step",
+    "problem": "Green65.green_65.R1.H2.R1.H1",
+    "ok": true,
+    "kind": "open",
+    "polarity": "proof",
+    "theorem": "OMA.solution",
+    "imports": "OMAReductions.R_Green65_green_65_R1_H2_R1",
+    "errors": [],
+    "target": "OMA.R_Green65_green_65_R1_H2_R1.H1",
+    "needsReduction": "Green65.green_65.R1.H2.R1",
+    "verdict": "accepted",
+    "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+    "log": "OMASubmission_7.lean:2990:2: warning: Try this: \n  letI\u0335\n\nThe goal is a proposition, so `let` is preferred over `letI`.\nThe difference between `let` and `letI` is that `letI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  }
+}

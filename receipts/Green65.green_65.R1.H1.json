@@ -1,0 +1,31 @@
+{
+  "file": "proofs/Green65.green_65.R1.H1.lean",
+  "proof_sha256": "5fe337164ffc81a1eed6b91429d35e7d497d14fde864fba52ca1b756f4badba1",
+  "checker_sha256": "59190c1af6dd215a2acda93bec1732693dc0507057e278567b3bcf773eded453",
+  "fc_pin": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "memory_limit_bytes": 6442450944,
+  "swap_enabled": false,
+  "cpus": "6,7",
+  "accepted": true,
+  "measurement": {
+    "checker_exit": 0,
+    "elapsed_seconds": 256.82044556800975,
+    "peak_cgroup_bytes": 2220666880
+  },
+  "verdict": {
+    "file": "proofs/Green65.green_65.R1.H1.lean",
+    "type": "step",
+    "problem": "Green65.green_65.R1.H1",
+    "ok": true,
+    "kind": "open",
+    "polarity": "proof",
+    "theorem": "OMA.solution",
+    "imports": "OMAReductions.R_Green65_green_65_R1",
+    "errors": [],
+    "target": "OMA.R_Green65_green_65_R1.H1",
+    "needsReduction": "Green65.green_65.R1",
+    "verdict": "accepted",
+    "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+    "log": "'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  }
+}

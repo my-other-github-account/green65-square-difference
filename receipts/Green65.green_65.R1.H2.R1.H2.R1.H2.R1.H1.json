@@ -1,0 +1,31 @@
+{
+  "file": "proofs/Green65.green_65.R1.H2.R1.H2.R1.H2.R1.H1.lean",
+  "proof_sha256": "7420928edb1a82c7ee9ad364e224b03338b916821741daa77b77dcb1ffde3cf8",
+  "checker_sha256": "59190c1af6dd215a2acda93bec1732693dc0507057e278567b3bcf773eded453",
+  "fc_pin": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "memory_limit_bytes": 6442450944,
+  "swap_enabled": false,
+  "cpus": "2,3",
+  "accepted": true,
+  "measurement": {
+    "checker_exit": 0,
+    "elapsed_seconds": 490.29955087999406,
+    "peak_cgroup_bytes": 2635546624
+  },
+  "verdict": {
+    "file": "proofs/Green65.green_65.R1.H2.R1.H2.R1.H2.R1.H1.lean",
+    "type": "step",
+    "problem": "Green65.green_65.R1.H2.R1.H2.R1.H2.R1.H1",
+    "ok": true,
+    "kind": "open",
+    "polarity": "proof",
+    "theorem": "OMA.solution",
+    "imports": "OMAReductions.R_Green65_green_65_R1_H2_R1_H2_R1_H2_R1",
+    "errors": [],
+    "target": "OMA.R_Green65_green_65_R1_H2_R1_H2_R1_H2_R1.H1",
+    "needsReduction": "Green65.green_65.R1.H2.R1.H2.R1.H2.R1",
+    "verdict": "accepted",
+    "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+    "log": "OMASubmission_7.lean:381:17: warning: This simp argument is unused:\n  Q55\n\nHint: Omit it from the simp argument list.\n  [apply] simp [\u03c8, Q11]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nOMASubmission_7.lean:3906:10: warning: This simp argument is unused:\n  Q12\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zq]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nOMASubmission_7.lean:4189:33: warning: This simp argument is unused:\n  Q12\n\nHint: Omit it from the simp argument list.\n  [apply] simp [ha]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nOMASubmission_7.lean:4692:7: warning: This simp argument is unused:\n  Q1b\n\nHint: Omit it from the simp argument list.\n  [apply] simp\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nOMASubmission_7.lean:5409:7: warning: This simp argument is unused:\n  Q1b\n\nHint: Omit it from the simp argument list.\n  [apply] simp [hp0]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nOMASubmission_7.lean:9717:11: warning: This simp argument is unused:\n  Q12\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zfE]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nOMASubmission_7.lean:9770:29: warning: This simp argument is unused:\n  Q44\n\nHint: Omit it from the simp argument list.\n  [apply] simp\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nOMASubmission_7.lean:12158:20: warning: This simp argument is unused:\n  Q2e\n\nHint: Omit it from the simp argument list.\n  [apply] simp [hA, hi, hs, hz]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nOMASubmission_7.lean:13460:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).\n\nNote: This linter can be disabled with `set_option linter.style.moduleDocstring false`\nOMASubmission_7.lean:13464:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).\n\nNote: This linter can be disabled with `set_option linter.style.moduleDocstring false`\nOMASubmission_7.lean:13560:1: warning: Try this: \n  letI\u0335\n\nThe goal is a proposition, so `let` is preferred over `letI`.\nThe difference between `let` and `letI` is that `letI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "file": "reductions/Green65.green_65.R1.H2.R1.lean",
+  "proof_sha256": "b9b1ac923347f138fb0fbc5bc2b73fac30f2ddc5bad4b56abfc11d4541c35fc9",
+  "checker_sha256": "59190c1af6dd215a2acda93bec1732693dc0507057e278567b3bcf773eded453",
+  "fc_pin": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "memory_limit_bytes": 6442450944,
+  "swap_enabled": false,
+  "cpus": "8,9",
+  "accepted": true,
+  "measurement": {
+    "checker_exit": 0,
+    "elapsed_seconds": 198.71141144000285,
+    "peak_cgroup_bytes": 1869713408
+  },
+  "verdict": {
+    "file": "reductions/Green65.green_65.R1.H2.R1.lean",
+    "type": "reduction",
+    "problem": "Green65.green_65.R1.H2.R1",
+    "hypotheses": [
+      "let H := 24; let T := 80\n  let V := Fin (2*T+1) \u2192 Equiv.Perm (Fin H)\n  let M (k:\u2115):(q:\u2115) \u2192 [NeZero q] \u2192 ((V \u2192 ZMod q) \u2192 \u211d) \u2192 \u211d := fun q _ G =>\n      \u2211 S \u2208 (univ:Finset (Fin (2*T+1))).powerset, let E := ({b // b \u2209 S} \u2192 Equiv.Perm (Fin H)) \u00d7 Fin ((H.factorial/2)^S.card)\n      if S.card \u2264 T+1 \u2227 k \u2264 S.card then (q:\u211d)^(-(S.card:\u211d)/16) *\n        univ.expect fun Y:E \u2192 ZMod q => univ.expect fun i:V \u2192 Fin ((H.factorial/2)^S.card) =>\n        (\u220f e \u2208 (by classical exact if S.card \u2264 T then univ.filter fun e:E \u00d7 E =>\n            T+1 \u2264 (univ.filter fun b => e.2.1 b = e.1.1 b * finRotate H).card else \u2205),\n          (by classical exact if Y e.2 - Y e.1 \u2260 0 \u2227 IsSquare (Y e.2 - Y e.1) then (1:\u211d) else 0)) *\n        Real.exp (1/2 * \u2211 v, \u2211 w, (\u2211 b \u2208 S, \u2211 \u03c0:{\u03c0:Fin H \u00d7 Fin H // \u03c0.1 < \u03c0.2},\n            if w = Function.update v b (v b * Equiv.swap \u03c0.1.1 \u03c0.1.2) then (1/(10*(H:\u211d)^2))^(\u03c0.1.2.val - \u03c0.1.1.val) else 0) *\n          if i v = i w then 1 else 0) *\n        G fun v => Y (fun b => v b.1, i v)\n      else 0\n  \u2200\u1da0 q:\u2115 in atTop, \u2200 (_:q.Prime) [NeZero q], (M 0 q fun _ => 1)\u207b\u00b9 * M (T+1) q (fun _ => 1) \u2264 1/(q:\u211d)^4",
+      "let H := 24; let T := 80\n  let V := Fin (2*T+1) \u2192 Equiv.Perm (Fin H)\n  let M (k:\u2115):(q:\u2115) \u2192 [NeZero q] \u2192 ((V \u2192 ZMod q) \u2192 \u211d) \u2192 \u211d := fun q _ G =>\n      \u2211 S \u2208 (univ:Finset (Fin (2*T+1))).powerset, let E := ({b // b \u2209 S} \u2192 Equiv.Perm (Fin H)) \u00d7 Fin ((H.factorial/2)^S.card)\n      if S.card \u2264 T+1 \u2227 k \u2264 S.card then (q:\u211d)^(-(S.card:\u211d)/16) *\n        univ.expect fun Y:E \u2192 ZMod q => univ.expect fun i:V \u2192 Fin ((H.factorial/2)^S.card) =>\n        (\u220f e \u2208 (by classical exact if S.card \u2264 T then univ.filter fun e:E \u00d7 E =>\n            T+1 \u2264 (univ.filter fun b => e.2.1 b = e.1.1 b * finRotate H).card else \u2205),\n          (by classical exact if Y e.2 - Y e.1 \u2260 0 \u2227 IsSquare (Y e.2 - Y e.1) then (1:\u211d) else 0)) *\n        Real.exp (1/2 * \u2211 v, \u2211 w, (\u2211 b \u2208 S, \u2211 \u03c0:{\u03c0:Fin H \u00d7 Fin H // \u03c0.1 < \u03c0.2},\n            if w = Function.update v b (v b * Equiv.swap \u03c0.1.1 \u03c0.1.2) then (1/(10*(H:\u211d)^2))^(\u03c0.1.2.val - \u03c0.1.1.val) else 0) *\n          if i v = i w then 1 else 0) *\n        G fun v => Y (fun b => v b.1, i v)\n      else 0\n  \u2200\u1da0 P:\u2115 in atTop, \u2203 a D:\u211d, 0<a \u2227 1\u2264D \u2227 \u2200 N:\u2115, 1\u2264N \u2192 \u2200 B:Finset \u2115,\n  (Icc P N).filter Nat.Prime \u2286 B \u2192 \u2200 (hb : \u2200 q \u2208 B, P \u2264 q \u2227 q.Prime),\n  (\u2200 q\u2208B, \u2200 [NeZero q], (M 0 q fun _ => 1)\u207b\u00b9 * M (T+1) q (fun _ => 1) \u2264 1/(q:\u211d)^4) \u2192 \u2200 A:Finset \u2115, A\u2286range N \u2192 (\u2200 x \u2208 A, \u2200 y \u2208 A, \u2200 m : \u2115, 1 \u2264 m \u2192 y \u2260 x + m^2) \u2192\n  let J := \u21a5B\n  letI:\u2200 j:J,NeZero j.1 := fun j => \u27e8(hb j j.2).2.ne_zero\u27e9\n  let g:(\u2200 j:J, ZMod j.1) \u2192 \u211d := fun x => \u2211 U \u2208 univ.filter (fun U:Finset J => \u220f j \u2208 U, j.1 \u2264 \u230a(N:\u211d)^(1/100000:\u211d)\u230b\u208a),\n      (N:\u211d)\u207b\u00b9 * \u2211 n \u2208 range N, (if n \u2208 A then 1 else 0) * \u220f j \u2208 U, ((if x j - n = 0 then (j.1:\u211d) else 0) - 1)\n  (\u2211 z: \u2200 j:J, V \u2192 ZMod j.1, (\u220f j, (M 0 j.1 fun _ => 1)\u207b\u00b9 * M 0 j.1 fun y => if y = z j then 1 else 0) * \u220f v, g fun j => z j v) \u2264 D*(N:\u211d)^(-a)"
+    ],
+    "module": "OMAReductions.R_Green65_green_65_R1_H2_R1",
+    "ok": true,
+    "kind": "open",
+    "polarity": "proof",
+    "theorem": "OMA.R_Green65_green_65_R1_H2_R1.main",
+    "imports": "OMAReductions.R_Green65_green_65_R1",
+    "errors": [],
+    "target": "OMA.R_Green65_green_65_R1.H2",
+    "needsReduction": "Green65.green_65.R1",
+    "verdict": "accepted",
+    "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+    "log": "'OMA.R_Green65_green_65_R1_H2_R1.main' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  }
+}
